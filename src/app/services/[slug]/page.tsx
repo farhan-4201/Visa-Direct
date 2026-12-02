@@ -18,14 +18,13 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { servicesData } from "@/data/servicesData";
 import { Button } from "@/components/ui/Button";
 import { SafeImage } from "@/components/ui/SafeImage";
+import { buildPageMetadata } from "@/lib/seo";
 
 interface ServicePageProps {
   params: Promise<{
     slug: string;
   }>;
 }
-
-export const instant = false;
 
 export async function generateStaticParams() {
   return servicesData.map((service) => ({
@@ -47,10 +46,11 @@ export async function generateMetadata({
     };
   }
 
-  return {
+  return buildPageMetadata({
     title: service.seoTitle ?? `${service.title} Consultants | Visa Direct Immigration`,
     description: service.seoDescription ?? service.shortDescription,
-  };
+    path: `/services/${service.slug}/`,
+  });
 }
 
 export default async function ServiceDetailPage({ params }: ServicePageProps) {

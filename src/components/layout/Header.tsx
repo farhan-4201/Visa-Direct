@@ -135,7 +135,7 @@ export function Header() {
             </a>
             <span className="inline-flex items-center gap-1.5 text-[#c68a4c] bg-[#c68a4c]/15 px-2.5 py-1 rounded text-[11px] font-bold border border-[#c68a4c]/30">
               <ShieldCheck className="w-3 h-3" />
-              <span>IAA Regulated · Reg No: F202536890</span>
+              <span>IAA Regulated · Reg No: 202200058</span>
             </span>
           </div>
         </div>
@@ -188,6 +188,8 @@ export function Header() {
               onMouseLeave={() => setActiveDropdown(null)}
             >
               <button
+                type="button"
+                onClick={() => setActiveDropdown(activeDropdown === "popular" ? null : "popular")}
                 className={`px-3 py-2 rounded-md text-sm font-semibold flex items-center gap-1 transition-colors ${
                   activeDropdown === "popular" || pathname.startsWith("/services")
                     ? "text-[#0c4c6d] bg-slate-50"
@@ -212,7 +214,8 @@ export function Header() {
                         Business & Corporate Immigration
                       </h4>
                       <Link
-                        href="/services"
+                        href="/services/"
+                        onClick={() => setActiveDropdown(null)}
                         className="text-xs text-[#c68a4c] hover:underline font-semibold"
                       >
                         View All
@@ -220,9 +223,10 @@ export function Header() {
                     </div>
                     <ul className="grid grid-cols-3 gap-x-4 gap-y-1.5">
                       {filteredBusinessServices.map((service) => (
-                                            <li key={service.id}>
+                        <li key={service.id}>
                           <Link
-                            href={`/services/${service.slug}`}
+                            href={`/services/${service.slug}/`}
+                            onClick={() => setActiveDropdown(null)}
                             className="block p-2 rounded-lg hover:bg-slate-50 text-slate-700 hover:text-[#0c4c6d] transition-colors"
                           >
                             <div className="text-sm font-semibold">{service.title}</div>
@@ -246,6 +250,8 @@ export function Header() {
               onMouseLeave={() => setActiveDropdown(null)}
             >
               <button
+                type="button"
+                onClick={() => setActiveDropdown(activeDropdown === "other" ? null : "other")}
                 className={`px-3 py-2 rounded-md text-sm font-semibold flex items-center gap-1 transition-colors ${
                   activeDropdown === "other"
                     ? "text-[#0c4c6d] bg-slate-50"
@@ -270,7 +276,8 @@ export function Header() {
                     {otherServicesList.map((item, idx) => (
                       <li key={idx}>
                         <Link
-                          href={`/services/${item.slug}`}
+                          href={`/services/${item.slug}/`}
+                          onClick={() => setActiveDropdown(null)}
                           className="flex items-center justify-between p-2 rounded-md text-xs font-semibold text-slate-700 hover:text-[#0c4c6d] hover:bg-slate-50 transition-colors"
                         >
                           <span>{item.name}</span>

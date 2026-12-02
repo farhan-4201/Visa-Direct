@@ -8449,8 +8449,8 @@ const allServicesData: ServiceItem[] = [
   category: "Business Immigration",
   shortDescription: "For experienced business founders seeking to establish an innovative, viable, and scalable business in the UK.",
   heroTagline: "Scale your innovative business in the UK with accelerated 3-year settlement.",
-  seoTitle: "Innovator Founder Visa UK | Business Immigration Support",
-  seoDescription: "Launch and scale your endorsed business in the UK. Comprehensive legal guidance for the Innovator Founder visa and 3-year ILR.",
+  seoTitle: "Innovator Visa UK | Endorsed Business & 3-Year ILR Support",
+  seoDescription: "Guidance for experienced founders on the UK Innovator Visa route, endorsing body criteria, business scalability, and 3-year settlement.",
   iconName: "TrendingUp",
   keyFeatures: [
     "Approved endorsing body criteria alignment",
@@ -9543,6 +9543,7 @@ const removedServiceIds = new Set([
   "secondment-worker-visa",
   "investor-visa",
   "parents-visa",
+  "innovator-visa-uk",
 ]);
 
 export const servicesData = allServicesData.filter(

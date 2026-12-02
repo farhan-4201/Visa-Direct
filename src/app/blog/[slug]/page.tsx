@@ -17,6 +17,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { blogPosts } from "@/data/blogData";
 import { Button } from "@/components/ui/Button";
 import { BlogCommentForm } from "@/components/blog/BlogCommentForm";
+import { buildPageMetadata } from "@/lib/seo";
 
 interface BlogPostPageProps {
   params: Promise<{
@@ -42,10 +43,11 @@ export async function generateMetadata({
     };
   }
 
-  return {
+  return buildPageMetadata({
     title: `${post.title} | Visa Direct Immigration Blog`,
     description: post.excerpt,
-  };
+    path: `/blog/${post.slug}/`,
+  });
 }
 
 export default async function BlogPostDetailPage({ params }: BlogPostPageProps) {

@@ -17,7 +17,7 @@ export function CtaBanner() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-[#c68a4c]/20 text-[#f5caa1] border border-[#c68a4c]/30 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">
             <ShieldCheck className="w-3.5 h-3.5" />
-            IAA Regulated UK Immigration Advisors · Reg No: F202536890
+            IAA Regulated UK Immigration Advisors · Reg No: 202200058
           </div>
 
           {/* Gold accent rule */}

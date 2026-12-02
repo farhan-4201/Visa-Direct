@@ -25,6 +25,12 @@ interface AppointmentPayload {
   notes?: string;
 }
 
+export const dynamic = "force-static";
+
+export async function GET() {
+  return NextResponse.json({ status: "ok" });
+}
+
 export async function POST(req: NextRequest) {
   const apiKey = process.env.RESEND_API_KEY ?? "";
   const officeEmail = "info@visadirectimmigration.com";

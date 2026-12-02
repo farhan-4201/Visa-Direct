@@ -14,12 +14,14 @@ import {
 import { PageHeader } from "@/components/ui/PageHeader";
 import { servicesData } from "@/data/servicesData";
 import { Button } from "@/components/ui/Button";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "UK Visa & Immigration Services | Visa Direct Immigration",
   description:
     "Explore our complete range of UK visa services across business sponsorship, personal & spouse visas, ancestry, student routes, and British citizenship.",
-};
+  path: "/services/",
+});
 
 export default function ServicesPage() {
   const businessVisas = servicesData.filter((s) => s.category === "Business Immigration");

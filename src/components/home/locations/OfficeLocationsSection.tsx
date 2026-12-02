@@ -42,7 +42,7 @@ export function OfficeLocationsSection() {
             </div>
             <div className="lg:w-1/2 lg:pl-8 flex flex-col sm:flex-row items-start gap-4">
               <Link
-                href="/appointment?consultation_type=offices"
+                href="/appointment/"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#c68a4c] text-white font-bold shadow-lg hover:bg-[#b3773b] transition-all hover:shadow-xl"
               >
                 <Calendar className="w-4 h-4" />

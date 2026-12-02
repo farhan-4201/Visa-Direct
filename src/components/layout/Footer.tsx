@@ -61,7 +61,7 @@ export function Footer() {
                     <span>IAA Regulated</span>
                   </div>
                   <div className="text-[11px] text-slate-300 font-medium">
-                    Reg No: <span className="font-bold text-[#c68a4c]">F202536890</span>
+                    Reg No: <span className="font-bold text-[#c68a4c]">202200058</span>
                   </div>
                 </div>
               </div>

@@ -132,24 +132,40 @@ export function AppointmentScheduler() {
         const selectedType = consultationTypes.find(
           (t) => t.id === booking.consultationType
         );
-        const res = await fetch("/api/appointment", {
+        const payload = JSON.stringify({
+          name: booking.fullName,
+          email: booking.email,
+          phone: booking.phone,
+          consultationType: selectedType?.title ?? booking.consultationType,
+          selectedDate: booking.selectedDate,
+          selectedTime: booking.selectedTime,
+          notes: booking.notes,
+        });
+
+        // Try PHP backend endpoint (for static / cPanel shared hosting)
+        let res = await fetch("/api/appointment.php", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            name: booking.fullName,
-            email: booking.email,
-            phone: booking.phone,
-            consultationType: selectedType?.title ?? booking.consultationType,
-            selectedDate: booking.selectedDate,
-            selectedTime: booking.selectedTime,
-            notes: booking.notes,
-          }),
+          body: payload,
         });
+
+        // Fallback to Next.js API route if .php returns 404
+        if (!res.ok && res.status === 404) {
+          res = await fetch("/api/appointment", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: payload,
+          });
+        }
         if (res.ok) {
           setEmailSent(true);
         } else {
-          const data = await res.json();
-          setEmailError(data.error ?? "Could not send confirmation email.");
+          try {
+            const data = await res.json();
+            setEmailError(data.error ?? "Could not send confirmation email.");
+          } catch {
+            setEmailError("Could not send confirmation email.");
+          }
         }
       } catch {
         setEmailError("Network error sending confirmation.");

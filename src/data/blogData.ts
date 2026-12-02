@@ -17,27 +17,6 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
-    id: "post-1",
-    slug: "sole-representative-visa",
-    title: "Expanding Business Horizons: Sole Representative Visa in the UK",
-    category: "Sole Representative Visa",
-    date: "February 18, 2026",
-    day: "18",
-    month: "Feb",
-    author: "Senior Legal Team",
-    readTime: "5 min read",
-    commentsCount: 3,
-    excerpt:
-      "Explore how international companies establish commercial branches in the UK through key executive relocation and regulatory compliance strategies.",
-    content: [
-      "For international businesses seeking entry into the vibrant United Kingdom market, deploying a senior executive to establish a commercial outpost remains a proven strategic route. Although initial entry criteria have evolved through the Global Business Mobility framework, extension and settlement pathways for existing sole representatives remain vital.",
-      "The applicant must possess the requisite experience, authority, and specialized operational understanding to negotiate and take executive decisions on behalf of the overseas parent firm. The parent entity must maintain its genuine trading center outside the United Kingdom.",
-      "Strategic planning, audited financial proof, and a credible expansion roadmap are essential ingredients for a successful filing before the Home Office.",
-    ],
-    tags: ["Business Expansion", "Corporate Mobility", "UK Market"],
-    featuredImagePlaceholderText: "UK Corporate Expansion & Representation",
-  },
-  {
     id: "post-2",
     slug: "skilled-worker-visa",
     title: "Skilled Worker Visa: Your Gateway to UK Professional Opportunities",

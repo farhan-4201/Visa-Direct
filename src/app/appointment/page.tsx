@@ -3,12 +3,14 @@ import { Metadata } from "next";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { AppointmentScheduler } from "@/components/appointment/AppointmentScheduler";
 import { CheckCircle2, ShieldCheck, Clock, FileCheck2 } from "lucide-react";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Book a Consultation | Visa Direct Immigration",
   description:
     "Schedule an initial case assessment with a qualified UK immigration solicitor. Choose between online video, telephone, or in-person consultations.",
-};
+  path: "/appointment/",
+});
 
 export default function AppointmentPage() {
   const preparationTips = [

@@ -38,7 +38,7 @@ export function OurProcessSection() {
         </div>
 
         <div className="mt-14 text-center">
-          <Link href="/appointment?consultation_type=process" className="inline-flex items-center gap-2 text-sm font-bold text-[#0c4c6d] hover:text-[#083248] bg-slate-50 hover:bg-slate-100 px-6 py-3 rounded-xl border border-slate-200 transition-colors">
+          <Link href="/appointment/" className="inline-flex items-center gap-2 text-sm font-bold text-[#0c4c6d] hover:text-[#083248] bg-slate-50 hover:bg-slate-100 px-6 py-3 rounded-xl border border-slate-200 transition-colors">
             <span>Arrange an Immigration Consultation</span>
             <ArrowRight className="w-4 h-4" />
           </Link>

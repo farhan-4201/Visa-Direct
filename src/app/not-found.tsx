@@ -27,8 +27,11 @@ export default function NotFound() {
           <Button href="/" variant="primary" icon={<Home className="w-4 h-4" />}>
             Return to Homepage
           </Button>
-          <Button href="/services" variant="outline" icon={<Search className="w-4 h-4" />}>
+          <Button href="/services/" variant="outline" icon={<Search className="w-4 h-4" />}>
             Browse Visa Services
+          </Button>
+          <Button href="/contact/" variant="outline" icon={<Phone className="w-4 h-4" />}>
+            Contact Us
           </Button>
         </div>
 

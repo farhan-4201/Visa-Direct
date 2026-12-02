@@ -14,12 +14,14 @@ import {
 import { PageHeader } from "@/components/ui/PageHeader";
 import { successStories } from "@/data/successStoriesData";
 import { Button } from "@/components/ui/Button";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Client Success Stories | Visa Direct Immigration",
   description:
     "Real-world visa outcomes and client success stories handled by our Bristol and Birmingham UK immigration legal advisors.",
-};
+  path: "/success-stories/",
+});
 
 export default function SuccessStoriesPage() {
   return (

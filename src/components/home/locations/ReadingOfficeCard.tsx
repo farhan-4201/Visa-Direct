@@ -53,7 +53,7 @@ export function ReadingOfficeCard() {
 
         {/* CTA */}
         <Link
-          href="/appointment?consultation_type=reading_office"
+          href="/appointment/"
           className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#c68a4c] via-[#cf9456] to-[#b37438] text-white font-bold shadow-lg shadow-[#c68a4c]/30 hover:shadow-xl hover:shadow-[#c68a4c]/50 hover:-translate-y-1 transition-all duration-300 border border-amber-300/30 text-center"
         >
           <span>Contact Our Reading Team</span>
@@ -65,7 +65,7 @@ export function ReadingOfficeCard() {
       <div className="p-4 border-t border-slate-100 bg-slate-50">
         <div className="flex items-center gap-2">
           <ShieldCheck className="w-3.5 h-3.5 text-[#c68a4c] shrink-0" />
-          <span className="text-xs text-slate-500">IAA Regulated · Reg No: F202536890</span>
+          <span className="text-xs text-slate-500">IAA Regulated · Reg No: 202200058</span>
         </div>
       </div>
     </div>

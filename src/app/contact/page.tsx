@@ -15,12 +15,14 @@ import {
 import { PageHeader } from "@/components/ui/PageHeader";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { ContactFaqSection } from "@/components/contact/ContactFaqSection";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Contact Visa Direct Immigration | UK Visa Enquiries",
   description:
     "Contact Visa Direct Immigration to discuss your immigration enquiry. Find our contact details & office information for Birmingham, Bristol & Reading.",
-};
+  path: "/contact/",
+});
 
 const offices = [
   {

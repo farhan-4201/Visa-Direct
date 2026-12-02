@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { SITE_NAME, SITE_URL } from "@/lib/seo";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -12,11 +13,20 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "UK Immigration Consultant Bristol & Birmingham | Visa Direct Immigration",
   description:
     "Trusted UK immigration consultants in Bristol & Birmingham offering expert legal guidance for work, spouse, family, student, and business immigration visas.",
+  openGraph: {
+    siteName: SITE_NAME,
+    type: "website",
+    locale: "en_GB",
+  },
   verification: {
-    google: "Kmcq0asGYlhGVtL6D1ZlHUGSB4kKhJmiqWl-w_F6omg",
+    google: [
+      "Kmcq0asGYlhGVtL6D1ZlHUGSB4kKhJmiqWl-w_F6omg",
+      "rqZdIajXcbhdXmwm9qSTdiLwb8lPBm2ehNSjsV7aIBo",
+    ],
   },
   keywords: [
     "UK immigration consultant",
@@ -30,18 +40,16 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: "https://visadirectimmigration.com/wp-content/uploads/2024/02/cropped-cropped-Visa-Direct-Immigration-2-32x32.png",
-        sizes: "32x32",
-        type: "image/png",
+        url: "/favicon.ico?v=2",
+        sizes: "any",
       },
       {
-        url: "https://visadirectimmigration.com/wp-content/uploads/2024/02/cropped-cropped-Visa-Direct-Immigration-2-192x192.png",
-        sizes: "192x192",
+        url: "/favicon.png?v=2",
+        sizes: "64x64",
         type: "image/png",
       },
     ],
-    apple:
-      "https://visadirectimmigration.com/wp-content/uploads/2024/02/cropped-cropped-Visa-Direct-Immigration-2-180x180.png",
+    apple: "/apple-touch-icon.png?v=2",
   },
 };
 

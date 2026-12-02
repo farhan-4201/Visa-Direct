@@ -9,7 +9,7 @@ export function FinalCtaSection() {
         <div className="max-w-3xl mx-auto text-center space-y-7">
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#c68a4c]/20 text-[#f5caa1] border border-[#c68a4c]/30 text-xs font-bold uppercase tracking-widest">
             <ShieldCheck className="w-3.5 h-3.5" />
-            IAA Regulated UK Immigration Advisors · Reg No: F202536890
+            IAA Regulated UK Immigration Advisors · Reg No: 202200058
           </span>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-[1.15] tracking-tight text-white">
@@ -24,7 +24,7 @@ export function FinalCtaSection() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
-            <Link href="/appointment?consultation_type=final_enquiry" className="group relative inline-flex items-center gap-2.5 px-8 py-4 rounded-xl bg-gradient-to-r from-[#c68a4c] via-[#cf9456] to-[#b37438] hover:from-[#b37438] hover:to-[#c68a4c] text-white font-extrabold text-base shadow-xl shadow-[#c68a4c]/30 hover:shadow-2xl hover:shadow-[#c68a4c]/50 hover:-translate-y-1 active:translate-y-0 transition-all duration-300 border border-amber-300/30 w-full sm:w-auto justify-center">
+            <Link href="/appointment/" className="group relative inline-flex items-center gap-2.5 px-8 py-4 rounded-xl bg-gradient-to-r from-[#c68a4c] via-[#cf9456] to-[#b37438] hover:from-[#b37438] hover:to-[#c68a4c] text-white font-extrabold text-base shadow-xl shadow-[#c68a4c]/30 hover:shadow-2xl hover:shadow-[#c68a4c]/50 hover:-translate-y-1 active:translate-y-0 transition-all duration-300 border border-amber-300/30 w-full sm:w-auto justify-center">
               <Calendar className="w-5 h-5 text-white transition-transform duration-300 group-hover:scale-110 shrink-0" />
               <span>Book a Consultation</span>
               <ArrowRight className="w-4 h-4 text-white/90 transition-transform duration-300 group-hover:translate-x-1 shrink-0" />

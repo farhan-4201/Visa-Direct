@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import { HeroSection } from "@/components/home/HeroSection";
 import { QuickConsultationSection } from "@/components/home/QuickConsultationSection";
 import { AboutSection } from "@/components/home/AboutSection";
@@ -10,6 +11,14 @@ import { OfficeLocationsSection } from "@/components/home/locations/OfficeLocati
 import { FAQSection } from "@/components/home/FAQSection";
 import { FinalCtaSection } from "@/components/home/FinalCtaSection";
 import { FinalContactStrip } from "@/components/home/FinalContactStrip";
+import { buildPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildPageMetadata({
+  title: "UK Immigration Consultant Bristol & Birmingham | Visa Direct Immigration",
+  description:
+    "Trusted UK immigration consultants in Bristol & Birmingham offering expert legal guidance for work, spouse, family, student, and business immigration visas.",
+  path: "/",
+});
 
 export default function HomePage() {
   return (

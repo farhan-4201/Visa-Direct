@@ -1,0 +1,172 @@
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # ---------------------------------------------------------------------------
+  # 0. Canonical Host & Protocol Enforcement (HTTPS + non-www, single-hop)
+  # ---------------------------------------------------------------------------
+  # If www (with or without HTTPS) and missing trailing slash on a non-file URL,
+  # redirect in one hop to https://visadirectimmigration.com/<path>/
+  RewriteCond %{HTTP_HOST} ^www\.visadirectimmigration\.com$ [NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]{2,5}$
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.*)$ https://visadirectimmigration.com/$1/ [R=301,L]
+
+  # Otherwise redirect www -> non-www HTTPS in one hop
+  RewriteCond %{HTTP_HOST} ^www\.visadirectimmigration\.com$ [NC]
+  RewriteRule ^(.*)$ https://visadirectimmigration.com/$1 [R=301,L]
+
+  # Force HTTPS on non-www when behind proxy/direct HTTP
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]{2,5}$
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.*)$ https://visadirectimmigration.com/$1/ [R=301,L]
+
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteRule ^(.*)$ https://visadirectimmigration.com/$1 [R=301,L]
+
+  # ---------------------------------------------------------------------------
+  # 1. WordPress Leftovers -> 404 (never 403 or trailing-slash redirect)
+  # ---------------------------------------------------------------------------
+  RewriteRule ^wp-json(/.*)?$ - [R=404,L]
+  RewriteRule ^wp-content(/.*)?$ - [R=404,L]
+  RewriteRule ^wp-admin(/.*)?$ - [R=404,L]
+  RewriteRule ^wp-includes(/.*)?$ - [R=404,L]
+  RewriteRule ^search(/.*)?$ - [R=404,L]
+
+  # ---------------------------------------------------------------------------
+  # 2. Forward API calls to PHP endpoint
+  # ---------------------------------------------------------------------------
+  RewriteRule ^api/appointment/?$ api/appointment.php [L,QSA]
+
+  # ---------------------------------------------------------------------------
+  # 3. Legacy WordPress Home, Contact & About Aliases (301, single-hop)
+  # ---------------------------------------------------------------------------
+  RewriteRule ^home/?$ / [R=301,L]
+  RewriteRule ^home-1/?$ / [R=301,L]
+  RewriteRule ^home-2/?$ / [R=301,L]
+  RewriteRule ^home-new/?$ / [R=301,L]
+  RewriteRule ^index\.php$ / [R=301,L]
+  RewriteRule ^contact-us-new/?$ /contact/ [R=301,L]
+  RewriteRule ^about-us/?$ /about/ [R=301,L]
+  RewriteRule ^new-about/?$ /about/ [R=301,L]
+  RewriteRule ^success-stories-2/?$ /success-stories/ [R=301,L]
+
+  # ---------------------------------------------------------------------------
+  # 4. Legacy WordPress Category Archives -> Closest /services/ or /blog/ (301)
+  # ---------------------------------------------------------------------------
+  RewriteRule ^category/entrepreneur-visa/?$ /services/innovator-visa/ [R=301,L]
+  RewriteRule ^category/uk-student-visa/?$ /services/uk-student-visa/ [R=301,L]
+  RewriteRule ^category/development-and-talent-visa/?$ /services/global-talent-visa/ [R=301,L]
+  RewriteRule ^category/uk-work-visa/?$ /services/skilled-worker-visa/ [R=301,L]
+  RewriteRule ^category/business-visitor-visas/?$ /services/business-visitor-visa/ [R=301,L]
+  RewriteRule ^category/charity-worker-visa/?$ /services/charity-worker-visa/ [R=301,L]
+  RewriteRule ^category/naturalization/?$ /services/naturalization/ [R=301,L]
+  RewriteRule ^category/child-dependent-relative-visa/?$ /services/child-dependent-visa/ [R=301,L]
+  RewriteRule ^category/sole-representative-visa/?$ /services/sole-representative-visa/ [R=301,L]
+  RewriteRule ^category/minister-of-religion-visa/?$ /services/minister-of-religion-visa/ [R=301,L]
+  RewriteRule ^category/uk-creative-worker-visa/?$ /services/creative-worker-visa/ [R=301,L]
+
+  # Wildcard WordPress taxonomy/author archives -> /blog/ (301)
+  RewriteRule ^tag(/.*)?$ /blog/ [R=301,L]
+  RewriteRule ^author(/.*)?$ /blog/ [R=301,L]
+  RewriteRule ^category(/.*)?$ /blog/ [R=301,L]
+
+  # ---------------------------------------------------------------------------
+  # 5. Legacy Root-Level Service Slugs -> /services/* (301, single-hop)
+  # ---------------------------------------------------------------------------
+  RewriteRule ^seasonal-worker-visas?/?$ /services/seasonal-worker-visa/ [R=301,L]
+  RewriteRule ^license-auditing/?$ /services/sponsor-licence-audit/ [R=301,L]
+  RewriteRule ^scale-up-visa/?$ /services/scale-up-visa/ [R=301,L]
+  RewriteRule ^innovator-visa-uk/?$ /services/innovator-visa/ [R=301,L]
+  RewriteRule ^uk-ancestry-visa/?$ /services/uk-ancestry-visa/ [R=301,L]
+  RewriteRule ^youth-mobility-visas?/?$ /services/youth-mobility-visa/ [R=301,L]
+  RewriteRule ^hiring-foreign-workers?/?$ /services/sponsor-license/ [R=301,L]
+  RewriteRule ^uk-service-supplier-visa/?$ /services/service-supplier-visa/ [R=301,L]
+  RewriteRule ^eu-family-permit/?$ /services/eu-family-permit/ [R=301,L]
+  RewriteRule ^uk-creative-worker-visa/?$ /services/creative-worker-visa/ [R=301,L]
+  RewriteRule ^visitor-visa/?$ /services/visitor-visa/ [R=301,L]
+  RewriteRule ^fee-waiver-applications/?$ /services/fee-waiver-applications/ [R=301,L]
+  RewriteRule ^sole-representative-visa-extention/?$ /services/sole-representative-visa/ [R=301,L]
+  RewriteRule ^uk-settlement-visa/?$ /services/uk-settlement-visa/ [R=301,L]
+  RewriteRule ^spouse-visa/?$ /services/spouse-visa/ [R=301,L]
+  RewriteRule ^skilled-worker-visa/?$ /services/skilled-worker-visa/ [R=301,L]
+  RewriteRule ^sponsor-license/?$ /services/sponsor-license/ [R=301,L]
+  RewriteRule ^graduate-visa/?$ /services/graduate-visa/ [R=301,L]
+  RewriteRule ^indefinite-leave-to-remain/?$ /services/indefinite-leave-to-remain/ [R=301,L]
+  RewriteRule ^global-talent-visa/?$ /services/global-talent-visa/ [R=301,L]
+  RewriteRule ^british-citizenship/?$ /services/british-citizenship/ [R=301,L]
+  RewriteRule ^parent-visa/?$ /services/parent-visa/ [R=301,L]
+  RewriteRule ^partner-visa/?$ /services/partner-visa/ [R=301,L]
+  RewriteRule ^family-visa/?$ /services/family-visa/ [R=301,L]
+  RewriteRule ^civil-partnership-visa/?$ /services/civil-partnership-visa/ [R=301,L]
+  RewriteRule ^child-dependent-visa/?$ /services/child-dependent-visa/ [R=301,L]
+  RewriteRule ^adult-dependent-relative(-visa)?/?$ /services/adult-dependent-relative/ [R=301,L]
+  RewriteRule ^uk-student-visa/?$ /services/uk-student-visa/ [R=301,L]
+  RewriteRule ^naturalization/?$ /services/naturalization/ [R=301,L]
+  RewriteRule ^charity-worker-visa/?$ /services/charity-worker-visa/ [R=301,L]
+  RewriteRule ^minister-of-religion-visa/?$ /services/minister-of-religion-visa/ [R=301,L]
+  RewriteRule ^sole-representative-visa/?$ /services/sole-representative-visa/ [R=301,L]
+  RewriteRule ^global-business-mobility/?$ /services/global-business-mobility/ [R=301,L]
+  RewriteRule ^uk-expansion-worker-visa/?$ /services/uk-expansion-worker-visa/ [R=301,L]
+  RewriteRule ^graduate-trainee-visa/?$ /services/graduate-trainee-visa/ [R=301,L]
+  RewriteRule ^long-term-work-visa/?$ /services/long-term-work-visa/ [R=301,L]
+  RewriteRule ^sports-person-visa/?$ /services/sports-person-visa/ [R=301,L]
+  RewriteRule ^investor-visa-tier-1/?$ /services/investor-visa-tier-1/ [R=301,L]
+  RewriteRule ^tier-1-investor-visa/?$ /services/investor-visa-tier-1/ [R=301,L]
+  RewriteRule ^innovator-visa/?$ /services/innovator-visa/ [R=301,L]
+  RewriteRule ^innovator-founder-visa/?$ /services/innovator-visa/ [R=301,L]
+  RewriteRule ^sponsor-licence-audit/?$ /services/sponsor-licence-audit/ [R=301,L]
+  RewriteRule ^business-visitor-visas?/?$ /services/business-visitor-visa/ [R=301,L]
+  RewriteRule ^business-visit-visa/?$ /services/business-visitor-visa/ [R=301,L]
+
+  # ---------------------------------------------------------------------------
+  # 6. Duplicate /services/* Aliases -> Canonical /services/* (301, single-hop)
+  # ---------------------------------------------------------------------------
+  RewriteRule ^services/tier-1-investor-visa/?$ /services/investor-visa-tier-1/ [R=301,L]
+  RewriteRule ^services/innovator-founder-visa/?$ /services/innovator-visa/ [R=301,L]
+  RewriteRule ^services/innovator-visa-uk/?$ /services/innovator-visa/ [R=301,L]
+  RewriteRule ^services/business-visit-visa/?$ /services/business-visitor-visa/ [R=301,L]
+  RewriteRule ^services/adult-dependent-relative-visa/?$ /services/adult-dependent-relative/ [R=301,L]
+  RewriteRule ^blog/sole-representative-visa/?$ /services/sole-representative-visa/ [R=301,L]
+
+  # ---------------------------------------------------------------------------
+  # 7. Sitemap: serve /sitemap.xml directly; redirect /sitemap.xml/ -> /sitemap.xml
+  # ---------------------------------------------------------------------------
+  RewriteRule ^sitemap\.xml/$ /sitemap.xml [R=301,L]
+
+  # ---------------------------------------------------------------------------
+  # 8. Enforce trailing slash on all non-file URLs
+  # ---------------------------------------------------------------------------
+  RewriteCond %{REQUEST_METHOD} !POST
+  RewriteCond %{REQUEST_URI} !^/api/
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]{2,5}$
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.*)$ /$1/ [R=301,L]
+
+  # ---------------------------------------------------------------------------
+  # 9. If directory with trailing slash exists, serve its index.html
+  # ---------------------------------------------------------------------------
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^(.*)/$ $1/index.html [L]
+
+  # ---------------------------------------------------------------------------
+  # 10. Clean URL fallback if direct .html exists
+  # ---------------------------------------------------------------------------
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}\.html -f
+  RewriteRule ^(.*)$ $1.html [L]
+</IfModule>
+
+<Files "sitemap.xml">
+  ForceType application/xml
+</Files>

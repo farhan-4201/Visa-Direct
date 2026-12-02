@@ -21,12 +21,14 @@ import {
 } from "lucide-react";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { servicesData } from "@/data/servicesData";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "About Visa Direct Immigration | UK Visa Advice",
   description:
     "Learn about Visa Direct Immigration and our approach to UK visa and immigration support for individuals, families, workers and businesses.",
-};
+  path: "/about/",
+});
 
 const whyChooseFeatures = [
   {

@@ -22,7 +22,6 @@ export default function BlogIndexPage() {
   const categories = [
     { name: "All Categories", count: blogPosts.length },
     { name: "Skilled Worker Visa", count: 1 },
-    { name: "Sole Representative Visa", count: 1 },
     { name: "Parent's Visa", count: 1 },
     { name: "Success Stories", count: 1 },
     { name: "Legal Advice", count: 1 },
