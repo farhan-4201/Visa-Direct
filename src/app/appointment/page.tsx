@@ -8,7 +8,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "Book a Consultation | Visa Direct Immigration",
   description:
-    "Schedule an initial case assessment with a qualified UK immigration solicitor. Choose between online video, telephone, or in-person consultations.",
+    "Schedule an initial case assessment with an IAA-regulated UK immigration adviser. Choose between online video, telephone, or in-person consultations.",
   path: "/appointment/",
 });
 
@@ -28,7 +28,7 @@ export default function AppointmentPage() {
     },
     {
       title: "Questions & Deadlines",
-      desc: "Prepare any urgent timeline constraints or specific questions for your solicitor.",
+      desc: "Prepare any urgent timeline constraints or specific questions for your immigration adviser.",
     },
   ];
 

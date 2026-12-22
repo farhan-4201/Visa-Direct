@@ -18,7 +18,7 @@ export function HeroSection() {
 
           {/* Main Hero Headline */}
           <h1 className="text-4xl sm:text-5xl font-black leading-[1.1] tracking-tight text-white">
-            UK Immigration Advice for Individuals, Families and Businesses
+            UK Visa and Immigration Advice in Ilford, Bristol &amp; Birmingham
           </h1>
 
           {/* Gold Accent Rule */}
@@ -38,7 +38,7 @@ export function HeroSection() {
           </p>
 
           <p className="text-sm sm:text-base md:text-lg text-slate-200 leading-relaxed font-light max-w-2xl">
-            With consultation options in Birmingham, Bristol and Reading, we aim to make it easier
+            With consultation options in Ilford, Bristol and Birmingham, we aim to make it easier
             to discuss your immigration needs and understand your next steps.
           </p>
 

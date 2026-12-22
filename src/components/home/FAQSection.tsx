@@ -4,34 +4,39 @@ import { FileText, HelpCircle, ChevronDown, Lightbulb, ShieldCheck } from "lucid
 export function FAQSection() {
   const faqs = [
     {
-      question: "What services does Visa Direct Immigration provide?",
+      question: "What UK immigration services do you offer?",
       answer:
-        "Visa Direct Immigration advertises support across several UK immigration routes, including spouse and family visas, student visas, visitor visas, sponsor licences, UK Ancestry visas, Charity Worker visas, settlement and British citizenship. Contact the team to confirm whether your particular case falls within its services.",
+        "We advise on spouse, partner, civil partnership, parent, visitor, student and Graduate visas, plus Ancestry visas, settlement, Indefinite Leave to Remain, British citizenship and fee waivers. For employers, we handle sponsor licences, sponsor licence audits, Skilled Worker and Global Business Mobility visas.",
     },
     {
-      question: "Can I get immigration advice in Birmingham, Bristol or Reading?",
+      question: "Where are your offices?",
       answer:
-        "The website lists office locations in all three cities. Contact the business before visiting to confirm current opening arrangements, appointment availability and the services available at your preferred location.",
+        "We have offices in Ilford, Bristol and Birmingham, and we also offer video and phone consultations to clients anywhere in the UK.",
     },
     {
-      question: "Can I get help with a UK visa application?",
+      question: "Are you regulated to give immigration advice?",
       answer:
-        "You can enquire about assistance with the visa routes advertised on the website. The type of support available will depend on your circumstances and the service agreed with the business.",
+        "Yes. We are regulated by the Immigration Advice Authority (IAA), registration number 202200058. You can check our registration on the IAA public register.",
     },
     {
-      question: "What documents do I need for a UK visa application?",
+      question: "Can you guarantee my visa will be approved?",
       answer:
-        "The required documents depend on the immigration route, your circumstances and the applicable rules. These may include identity documents, financial evidence, relationship records, sponsorship information or other supporting documents. Check the current official requirements before submitting an application.",
+        "No. No adviser can guarantee a Home Office decision. We assess your circumstances, explain the requirements and help you prepare a complete application.",
     },
     {
-      question: "Does Visa Direct Immigration guarantee visa approval?",
+      question: "How do I book a consultation?",
       answer:
-        "No immigration adviser can guarantee a Home Office decision. The outcome depends on the applicable rules, the evidence provided and the decision made by the relevant UK authorities.",
+        "Use our online booking form, call 0333 004 0117 (Mon-Sat, 9am-6pm) or email info@visadirectimmigration.com. Tell us which visa you are considering and we will confirm your options and next steps.",
     },
     {
-      question: "How do I arrange a consultation?",
+      question: "What documents will I need?",
       answer:
-        "You can use the website's consultation or contact form, or call 0333 0040117. Explain the type of visa you are considering and ask about consultation availability, fees and the scope of the service.",
+        "It depends on your route. Typical examples are identity documents, financial evidence, relationship records, accommodation details and English language proof. After your consultation we give you a checklist for your case.",
+    },
+    {
+      question: "Do you help employers as well as individuals?",
+      answer:
+        "Yes. We help UK businesses apply for and maintain a sponsor licence, audit their sponsorship systems and plan Skilled Worker and Global Business Mobility applications.",
     },
   ];
 

@@ -138,6 +138,18 @@ ErrorDocument 404 /404.html
   RewriteRule ^blog/sole-representative-visa/?$ /services/sole-representative-visa/ [R=301,L]
 
   # ---------------------------------------------------------------------------
+  # 6b. Legacy Query-String & Off-Topic / Old URL Redirects (301, single-hop)
+  # ---------------------------------------------------------------------------
+  RewriteCond %{QUERY_STRING} ^consultation_type=(birmingham_office|final_enquiry)$
+  RewriteRule ^appointment/?$ /appointment/? [R=301,L]
+
+  RewriteRule ^uk-work-visa/?$ /services/skilled-worker-visa/ [R=301,L]
+  RewriteRule ^success/?$ /success-stories/ [R=301,L]
+  RewriteRule ^footer/new-home/?$ / [R=301,L]
+  RewriteRule ^service-supplier-visas/?$ /services/service-supplier-visa/ [R=301,L]
+  RewriteRule ^entrepreneur-visa/?$ /services/innovator-visa/ [R=301,L]
+
+  # ---------------------------------------------------------------------------
   # 7. Sitemap: serve /sitemap.xml directly; redirect /sitemap.xml/ -> /sitemap.xml
   # ---------------------------------------------------------------------------
   RewriteRule ^sitemap\.xml/$ /sitemap.xml [R=301,L]

@@ -16,11 +16,10 @@ export function ReadingOfficeCard() {
       {/* Body */}
       <div className="p-8 flex-1 flex flex-col">
         <h3 className="text-2xl sm:text-3xl font-extrabold text-[#072333] tracking-tight mb-3">
-          Reading Office
+          Ilford Office (Primary)
         </h3>
         <p className="text-sm text-slate-600 leading-relaxed mb-6">
-          Our contact page also lists a Reading location for people wishing to enquire about our
-          UK immigration services.
+          Our primary Ilford location provides in-person and appointment-based UK immigration support.
         </p>
 
         {/* Contact Info Grid */}
@@ -34,7 +33,7 @@ export function ReadingOfficeCard() {
                 Address
               </p>
               <p className="text-sm text-slate-700 leading-relaxed">
-                Green Park, 200 Brook Drive, Reading, RG2 6UB
+                103 Cranbrook Road, Ilford, IG1 4PU, United Kingdom
               </p>
             </div>
           </div>
@@ -56,7 +55,7 @@ export function ReadingOfficeCard() {
           href="/appointment/"
           className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#c68a4c] via-[#cf9456] to-[#b37438] text-white font-bold shadow-lg shadow-[#c68a4c]/30 hover:shadow-xl hover:shadow-[#c68a4c]/50 hover:-translate-y-1 transition-all duration-300 border border-amber-300/30 text-center"
         >
-          <span>Contact Our Reading Team</span>
+          <span>Contact Our Ilford Team</span>
           <ArrowRight className="w-4 h-4" />
         </Link>
       </div>

@@ -22,7 +22,7 @@ export const successStories: SuccessStory[] = [
     originCountry: "Pakistan",
     outcome: "Multi-Entry 2-Year Visit Visa Approved",
     processingTime: "14 working days",
-    details: "After previous representatives failed to address Home Office concerns on home ties, our solicitors submitted comprehensive independent tax records, land registries, and an unassailable financial timeline.",
+    details: "After previous representatives failed to address Home Office concerns on home ties, our immigration advisers submitted comprehensive independent tax records, land registries, and an unassailable financial timeline.",
   },
   {
     id: "story-2",

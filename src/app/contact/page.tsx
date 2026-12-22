@@ -20,7 +20,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "Contact Visa Direct Immigration | UK Visa Enquiries",
   description:
-    "Contact Visa Direct Immigration to discuss your immigration enquiry. Find our contact details & office information for Birmingham, Bristol & Reading.",
+    "Contact Visa Direct Immigration to discuss your immigration enquiry. Find our contact details & office information for Birmingham, Bristol & Ilford.",
   path: "/contact/",
 });
 
@@ -41,19 +41,21 @@ const offices = [
     address: "Park House, Business Center, 10 Park St, Bristol BS1 5HX",
     email: "info@visadirectimmigration.com",
     phone: "0333 004 0117",
-    hours: "Monday – Friday: 9:00 AM – 5:30 PM",
+    hours: "Monday – Friday: 9:00 AM – 6:00 PM",
     isHeadquarters: false,
     mapsQuery: "Park+House+10+Park+St+Bristol+BS1+5HX",
   },
   {
-    city: "Reading",
-    name: "Reading Office",
-    address: "Green Park, 200 Brook Dr, Reading, RG2 6UB",
+    city: "Ilford",
+    name: "Ilford Office (Primary)",
+    address: "103 Cranbrook Road, Ilford, IG1 4PU, United Kingdom",
     email: "info@visadirectimmigration.com",
     phone: "0333 004 0117",
-    hours: "Monday – Friday: 9:00 AM – 5:30 PM",
+    hours: "Monday – Friday: 9:00 AM – 6:00 PM",
+    badge: "Primary",
     isHeadquarters: false,
-    mapsQuery: "Green+Park+200+Brook+Dr+Reading+RG2+6UB",
+    mapsQuery: "103+Cranbrook+Road+Ilford+IG1+4PU",
+    detailsUrl: "/locations/ilford/",
   },
 ];
 
@@ -213,6 +215,10 @@ export default function ContactPage() {
                       <span className="text-[10px] font-bold text-[#c68a4c] bg-[#c68a4c]/10 px-3 py-1 rounded-full border border-[#c68a4c]/30 uppercase tracking-wider">
                         Headquarters
                       </span>
+                    ) : office.badge ? (
+                      <span className="text-[10px] font-bold text-[#c68a4c] bg-[#c68a4c]/10 px-3 py-1 rounded-full border border-[#c68a4c]/30 uppercase tracking-wider">
+                        {office.badge}
+                      </span>
                     ) : (
                       <span className="text-[10px] font-bold text-slate-500 bg-slate-100 px-3 py-1 rounded-full uppercase tracking-wider">
                         Regional Office
@@ -265,15 +271,25 @@ export default function ContactPage() {
                 </div>
 
                 <div className="pt-6 mt-6 border-t border-slate-100 space-y-2">
-                  <a
-                    href={`https://www.google.com/maps/search/?api=1&query=${office.mapsQuery}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-1.5 w-full py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200 transition-colors"
-                  >
-                    <span>View on Google Maps</span>
-                    <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
-                  </a>
+                  {office.detailsUrl ? (
+                    <Link
+                      href={office.detailsUrl}
+                      className="inline-flex items-center justify-center gap-1.5 w-full py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200 transition-colors"
+                    >
+                      <span>View Ilford office details</span>
+                      <ArrowRight className="w-3.5 h-3.5 text-slate-400" />
+                    </Link>
+                  ) : (
+                    <a
+                      href={`https://www.google.com/maps/search/?api=1&query=${office.mapsQuery}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-1.5 w-full py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200 transition-colors"
+                    >
+                      <span>View on Google Maps</span>
+                      <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
+                    </a>
+                  )}
                   <Link
                     href="/appointment"
                     className="inline-flex items-center justify-center gap-1.5 w-full py-2.5 rounded-xl bg-[#0c4c6d] hover:bg-[#072333] text-white text-xs font-bold transition-colors"

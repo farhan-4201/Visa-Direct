@@ -48,7 +48,7 @@ export default function ServicesPage() {
             </h2>
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
               Every UK visa route carries strict evidentiary requirements set by the Home
-              Office. Our solicitors assess your circumstances, verify documentation against
+              Office. Our immigration advisers assess your circumstances, verify documentation against
               immigration rules, and prepare an unassailable application bundle.
             </p>
           </div>

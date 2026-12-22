@@ -4,6 +4,8 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { SITE_NAME, SITE_URL } from "@/lib/seo";
+import { getActiveOffices } from "@/lib/site-config";
+import { getLocalBusinessSchemas, getOrganizationSchema } from "@/lib/schema";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -12,11 +14,17 @@ const plusJakartaSans = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+const activeCities = getActiveOffices().map((o) => o.city);
+const cityList =
+  activeCities.length > 1
+    ? `${activeCities.slice(0, -1).join(", ")} & ${activeCities[activeCities.length - 1]}`
+    : activeCities[0] ?? "Ilford";
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "UK Immigration Consultant Bristol & Birmingham | Visa Direct Immigration",
+  title: `UK Immigration Advisers in ${cityList} | Visa Direct Immigration`,
   description:
-    "Trusted UK immigration consultants in Bristol & Birmingham offering expert legal guidance for work, spouse, family, student, and business immigration visas.",
+    "IAA-regulated UK immigration advisers (Reg No. 202200058) for work, spouse, family, student and sponsor licence applications. Book a consultation today.",
   openGraph: {
     siteName: SITE_NAME,
     type: "website",
@@ -28,15 +36,6 @@ export const metadata: Metadata = {
       "rqZdIajXcbhdXmwm9qSTdiLwb8lPBm2ehNSjsV7aIBo",
     ],
   },
-  keywords: [
-    "UK immigration consultant",
-    "Immigration lawyer Bristol",
-    "Visa consultant Birmingham",
-    "Skilled worker visa",
-    "Spouse visa UK",
-    "Sponsor license UK",
-    "British citizenship",
-  ],
   icons: {
     icon: [
       {
@@ -58,9 +57,23 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const orgSchema = getOrganizationSchema();
+  const localBusinessSchemas = getLocalBusinessSchemas();
+
   return (
     <html lang="en" className={`h-full antialiased scroll-smooth ${plusJakartaSans.variable}`}>
       <body className="min-h-full flex flex-col bg-white text-slate-800 font-sans">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
+        />
+        {localBusinessSchemas.map((schema, idx) => (
+          <script
+            key={idx}
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+          />
+        ))}
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

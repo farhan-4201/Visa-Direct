@@ -617,7 +617,7 @@ const allServicesData: ServiceItem[] = [
     category: "Business Immigration",
     shortDescription: "Pursue legal employment in eligible occupations with an authorized UK employer.",
     heroTagline: "Fast-track your professional UK career with end-to-end sponsorship and application support.",
-    seoTitle: "Skilled Worker Visa Solicitors UK | Visa Direct Immigration",
+    seoTitle: "Skilled Worker Visa Advisers UK | Visa Direct Immigration",
     seoDescription:
       "Need help with a UK Skilled Worker visa? Get guidance on eligibility, applications, fees and extensions from Visa Direct Immigration.",
     primaryCta: "Discuss Your Skilled Worker Visa",
@@ -632,7 +632,7 @@ const allServicesData: ServiceItem[] = [
     ],
     contentSections: [
       {
-        heading: "Skilled Worker Visa Solicitors UK",
+        heading: "Skilled Worker Visa Advisers UK",
         paragraphs: [
           "Looking to work in the United Kingdom? The Skilled Worker visa allows eligible overseas nationals to take up qualifying jobs with approved UK employers. However, meeting the sponsorship, occupation, salary and English language requirements is essential before submitting an application.",
           "Visa Direct Immigration provides guidance to individuals looking to apply for a Skilled Worker visa, switch from another eligible immigration route or extend their existing permission. We help applicants understand the relevant requirements, prepare supporting documents and navigate the application process.",
@@ -1841,7 +1841,7 @@ const allServicesData: ServiceItem[] = [
     shortDescription:
       "Learn how to apply for British citizenship, including eligibility, required documents, application fees and processing times.",
     heroTagline: "Understand the British citizenship requirements and prepare your application with confidence.",
-    seoTitle: "British Citizenship Application | UK Lawyers",
+    seoTitle: "British Citizenship Application | UK Advisers",
     seoDescription:
       "Learn how to apply for British citizenship, including eligibility, required documents, application fees and processing times. Get expert application support.",
     primaryCta: "Book Your Immigration Consultation",
@@ -2764,7 +2764,7 @@ const allServicesData: ServiceItem[] = [
           {
             heading: "Student Visa Guidance",
             paragraphs: [
-              "If you are looking for a student visa lawyer or solicitor, it is important to check the professional qualifications and authorisation of anyone providing regulated legal services. Visa Direct Immigration can discuss the application guidance and support available for your circumstances.",
+              "If you are looking for a student visa immigration adviser or immigration adviser, it is important to check the professional qualifications and authorisation of anyone providing regulated legal services. Visa Direct Immigration can discuss the application guidance and support available for your circumstances.",
               "Need help with your UK Student Visa? Contact our team to discuss your application.",
             ],
           },
@@ -3164,7 +3164,7 @@ const allServicesData: ServiceItem[] = [
           "Providing guidance on the route from an Ancestry Visa to settlement.",
         ],
         paragraphsAfterTable: [
-          "If you are searching for a UK Ancestry Visa lawyer or solicitor, make sure you check the individual's professional qualifications and authorisation before instructing them. You should understand who will handle your application and what services they are authorised to provide.",
+          "If you are searching for a UK Ancestry Visa immigration adviser or immigration adviser, make sure you check the individual's professional qualifications and authorisation before instructing them. You should understand who will handle your application and what services they are authorised to provide.",
           "Visa Direct Immigration offers immigration application guidance from its offices in Birmingham, Bristol and Reading, with support for applicants across the UK.",
           "Book Your Immigration Consultation to discuss your eligibility, documents and next steps.",
         ],
@@ -3845,7 +3845,7 @@ const allServicesData: ServiceItem[] = [
         paragraphs: [
           "Global Business Mobility applications involve several different routes, each with its own sponsorship, employment and financial conditions. Selecting the wrong pathway or submitting incomplete evidence can cause delays or refusal.",
           "Visa Direct Immigration provides guidance to individuals navigating UK work visa applications. Our team can help you understand the relevant route, review document requirements and prepare for the application process.",
-          "If you are searching for Global Business Mobility lawyers or Global Business Mobility Visa lawyers, it is important to check the professional's qualifications and authorisation before instructing them. You can contact Visa Direct Immigration to discuss the application guidance available for your circumstances.",
+          "If you are searching for Global Business Mobility immigration advisers or Global Business Mobility Visa immigration advisers, it is important to check the professional's qualifications and authorisation before instructing them. You can contact Visa Direct Immigration to discuss the application guidance available for your circumstances.",
           "Book Your Immigration Consultation.",
         ],
       },
@@ -4861,7 +4861,7 @@ const allServicesData: ServiceItem[] = [
     category: "Personal Immigration",
     shortDescription: "Join eligible family members in the UK with guidance on applications and immigration requirements.",
     heroTagline: "Understand your UK Family Visa options and prepare your application with confidence.",
-    seoTitle: "UK Family Visa Lawyers | Applications & Immigration Advice",
+    seoTitle: "UK Family Visa Advisers | Applications & Immigration Advice",
     seoDescription:
       "Need a UK Family Visa? Get guidance on spouse, partner, child and parent visa applications, eligibility, documents and Home Office requirements.",
     primaryCta: "Get Help with Your UK Family Visa Application",
@@ -5603,7 +5603,7 @@ const allServicesData: ServiceItem[] = [
           {
             heading: "Professional Guidance & Legal Authorisation",
             paragraphs: [
-              "If you are searching for a Youth Mobility Visa lawyer, solicitor or immigration attorney, it is important to check the professional's qualifications and authorisation before instructing them. Make sure you understand the nature of the service being provided and who will be responsible for handling your application.",
+              "If you are searching for a Youth Mobility Visa immigration adviser, immigration adviser or immigration attorney, it is important to check the professional's qualifications and authorisation before instructing them. Make sure you understand the nature of the service being provided and who will be responsible for handling your application.",
               "Visa Direct Immigration provides immigration application guidance from its offices in Birmingham, Bristol and Reading, supporting individuals who need help understanding UK immigration procedures.",
               "Book Your Immigration Consultation to discuss your circumstances and get guidance on the next steps.",
             ],
@@ -5987,7 +5987,7 @@ const allServicesData: ServiceItem[] = [
   category: "Business Immigration",
   shortDescription: "Work in the UK for a fast-growing scale-up business with initial sponsorship and unsponsored flexibility after 6 months.",
   heroTagline: "Join high-growth UK companies with independent career flexibility.",
-  seoTitle: "Scale Up Visa Lawyer UK | Visa Direct Immigration",
+  seoTitle: "Scale Up Visa Adviser UK | Visa Direct Immigration",
   seoDescription: "Get professional UK Scale Up Visa application support. We help with eligibility, sponsorship, documents, requirements and the application process.",
   primaryCta: "Book Your Immigration Consultation",
   iconName: "TrendingUp",
@@ -6182,9 +6182,9 @@ const allServicesData: ServiceItem[] = [
     {
       heading: "Scale-up Visa Immigration Adviser Support",
       paragraphs: [
-        "Applicants searching for a Scale-up Visa lawyer, solicitor or immigration adviser often need assistance understanding the sponsorship rules, checking their eligibility and preparing a complete application.",
+        "Applicants searching for a Scale-up Visa immigration adviser, immigration adviser or immigration adviser often need assistance understanding the sponsorship rules, checking their eligibility and preparing a complete application.",
         "The route has specific requirements, particularly around the approved employer, occupation code, salary threshold and six-month sponsored employment period. Understanding these conditions before applying can help you avoid mistakes and delays.",
-        "Visa Direct Immigration provides application guidance and support. If you are looking for a Scale-up Visa immigration lawyer, check their professional qualifications and authorisation before engaging them for regulated legal or immigration advice.",
+        "Visa Direct Immigration provides application guidance and support. If you are looking for a Scale-up Visa immigration immigration adviser, check their professional qualifications and authorisation before engaging them for regulated legal or immigration advice.",
         "We support applicants in Birmingham, Bristol and Reading, as well as remotely across the UK.",
         "Book Your Immigration Consultation to discuss your Scale-up Visa application and the support you may need."
       ]
@@ -6198,7 +6198,7 @@ const allServicesData: ServiceItem[] = [
   category: "Business Immigration",
   shortDescription: "Global Business Mobility route enabling senior managers or specialist employees to establish a UK commercial presence.",
   heroTagline: "Establish your overseas business in the UK commercial marketplace.",
-  seoTitle: "UK Expansion Worker Visa Lawyers | Visa Direct Immigration",
+  seoTitle: "UK Expansion Worker Visa Advisers | Visa Direct Immigration",
   seoDescription: "Need a UK Expansion Worker Visa consultant? Get professional application support with eligibility, sponsorship, documents, fees and requirements.",
   primaryCta: "Book Your Immigration Consultation",
   iconName: "Building2",
@@ -6372,10 +6372,10 @@ const allServicesData: ServiceItem[] = [
       ]
     },
     {
-      heading: "UK Expansion Worker Visa Lawyers and Consultant Support",
+      heading: "UK Expansion Worker Visa Advisers and Consultant Support",
       paragraphs: [
         "Applying for this visa involves both personal eligibility and detailed business sponsorship requirements. Mistakes in the sponsor licence application, overseas trading evidence, Certificate of Sponsorship or employee documents can cause delays or refusal.",
-        "If you are searching for UK Expansion Worker Visa lawyers, the best solicitors for UK Expansion Worker Visas or an immigration consultant, check the professional's qualifications, authorisation and experience with business immigration applications.",
+        "If you are searching for UK Expansion Worker Visa immigration advisers, the best immigration advisers for UK Expansion Worker Visas or an immigration consultant, check the professional's qualifications, authorisation and experience with business immigration applications.",
         "Visa Direct Immigration can provide application guidance to help you understand the requirements, prepare supporting documents and navigate the application process. We support clients in Birmingham, Bristol, Reading and across the UK through remote consultations.",
         "Book Your Immigration Consultation to discuss your UK Expansion Worker Visa application."
       ]
@@ -6390,7 +6390,7 @@ const allServicesData: ServiceItem[] = [
   shortDescription:
     "Understand UK Secondment Worker Visa eligibility, sponsorship, documents, application costs and processing times.",
   heroTagline: "Prepare your UK Secondment Worker Visa application with clear sponsorship and contract guidance.",
-  seoTitle: "UK Secondment Worker Visa Lawyers in the UK",
+  seoTitle: "UK Secondment Worker Visa Advisers in the UK",
   seoDescription:
     "Applying for a UK Secondment Worker Visa? Understand eligibility, sponsorship, documents, application costs and processing times. Get immigration guidance.",
   primaryCta: "Book Your Immigration Consultation",
@@ -6807,7 +6807,7 @@ const allServicesData: ServiceItem[] = [
         "Explaining the Creative Worker visa concession and its limitations.",
         "Providing guidance on application fees and processing times.",
         "Explaining extension requirements and dependant applications.",
-        "If you are searching for a Creative Worker Visa lawyer or solicitor, check the individual's professional qualifications and authorisation before instructing them. It is important to understand who will handle your case and what immigration services they are authorised to provide.",
+        "If you are searching for a Creative Worker Visa immigration adviser or immigration adviser, check the individual's professional qualifications and authorisation before instructing them. It is important to understand who will handle your case and what immigration services they are authorised to provide.",
         "Visa Direct Immigration provides immigration application guidance from its offices in Birmingham, Bristol and Reading, supporting individuals who need help understanding UK immigration procedures.",
         "Book Your Immigration Consultation to discuss your creative work, sponsorship arrangements and next steps.",
       ],
@@ -6986,7 +6986,7 @@ const allServicesData: ServiceItem[] = [
       heading: "How Visa Direct Immigration Can Help",
       paragraphs: [
         "Applying under the International Agreement route requires the correct sponsorship, eligible employment and supporting evidence. Visa Direct Immigration provides UK immigration application guidance, helping individuals understand visa requirements, organise documents and prepare for the application process.",
-        "If you are searching for international agreement visa solicitors or professional application support, contact our team to discuss your circumstances. Book Your Immigration Consultation.",
+        "If you are searching for international agreement visa immigration advisers or professional application support, contact our team to discuss your circumstances. Book Your Immigration Consultation.",
       ],
     },
     {
@@ -7259,7 +7259,7 @@ const allServicesData: ServiceItem[] = [
         "Explaining financial evidence and application fees.",
         "Guiding you through the online application process.",
         "Explaining visa conditions and permitted employment periods.",
-        "If you are searching for a UK Seasonal Worker Visa lawyer or solicitor, check the professional's qualifications and authorisation before instructing them. It is important to understand who will handle your application and what services they are authorised to provide.",
+        "If you are searching for a UK Seasonal Worker Visa immigration adviser or immigration adviser, check the professional's qualifications and authorisation before instructing them. It is important to understand who will handle your application and what services they are authorised to provide.",
         "Visa Direct Immigration provides immigration application guidance from its offices in Birmingham, Bristol and Reading, supporting individuals who need help understanding UK immigration procedures.",
         "Book Your Immigration Consultation to discuss your eligibility, sponsorship documents and application process.",
       ],
@@ -7382,8 +7382,8 @@ const allServicesData: ServiceItem[] = [
       answer: "You cannot extend this visa from inside the UK. However, you may apply for another Graduate Trainee Visa from outside the UK if you continue to meet the eligibility requirements."
     },
     {
-      question: "Can a Graduate Trainee Visa solicitor help with my application?",
-      answer: "An appropriately qualified immigration solicitor can provide legal advice and assistance where required. Visa Direct Immigration provides application guidance, document preparation support and help understanding the relevant immigration requirements."
+      question: "Can a Graduate Trainee Visa immigration adviser help with my application?",
+      answer: "An appropriately qualified immigration immigration adviser can provide legal advice and assistance where required. Visa Direct Immigration provides application guidance, document preparation support and help understanding the relevant immigration requirements."
     },
     {
       question: "Can my family join me on a Graduate Trainee Visa?",
@@ -7499,9 +7499,9 @@ const allServicesData: ServiceItem[] = [
       ]
     },
     {
-      heading: "Graduate Trainee Visa Lawyer and Adviser Support",
+      heading: "Graduate Trainee Visa Adviser and Adviser Support",
       paragraphs: [
-        "People searching for a Graduate Trainee Visa lawyer, solicitor or immigration adviser often need help understanding sponsorship requirements, checking their eligibility and preparing a complete application.",
+        "People searching for a Graduate Trainee Visa immigration adviser, immigration adviser or immigration adviser often need help understanding sponsorship requirements, checking their eligibility and preparing a complete application.",
         "Choosing an appropriate immigration service is important, particularly where your employment history, training programme or sponsorship arrangements require careful assessment.",
         "Visa Direct Immigration provides immigration application guidance and support. We support applicants in Birmingham, Bristol and Reading, as well as remotely across the UK.",
         "Book Your Immigration Consultation to discuss your Graduate Trainee Visa application."
@@ -7516,8 +7516,8 @@ const allServicesData: ServiceItem[] = [
   category: "Business Immigration",
   shortDescription: "Long-term visa route for religious leaders, pastoral workers, and missionaries taking up appointments with licensed UK faith bodies.",
   heroTagline: "Religious and pastoral leadership appointments in the United Kingdom.",
-  seoTitle: "Minister of Religion Visa Lawyer in the UK",
-  seoDescription: "Need a Minister of Religion Visa lawyer in the UK? Get professional application support with eligibility, sponsorship, documents and visa requirements.",
+  seoTitle: "Minister of Religion Visa Adviser in the UK",
+  seoDescription: "Need a Minister of Religion Visa immigration adviser in the UK? Get professional application support with eligibility, sponsorship, documents and visa requirements.",
   primaryCta: "Book Your Immigration Consultation",
   iconName: "Heart",
   keyFeatures: [
@@ -7718,7 +7718,7 @@ const allServicesData: ServiceItem[] = [
       heading: "Minister of Religion Visa Application Support",
       paragraphs: [
         "Applying under a sponsored religious work route involves more than completing an online form. The role, sponsor licence, Certificate of Sponsorship and supporting evidence must all meet the relevant immigration rules.",
-        "If you are searching for a Minister of Religion Visa solicitor, immigration lawyer or specialist religious visa adviser, check that the professional you approach has the appropriate authorisation and experience. Visa Direct Immigration can provide application guidance to help you understand the process and prepare your supporting information.",
+        "If you are searching for a Minister of Religion Visa immigration adviser, immigration immigration adviser or specialist religious visa adviser, check that the professional you approach has the appropriate authorisation and experience. Visa Direct Immigration can provide application guidance to help you understand the process and prepare your supporting information.",
         "We offer immigration application support to individuals in Birmingham, Bristol, Reading and across the UK through remote consultations.",
         "Book Your Immigration Consultation to discuss your Minister of Religion Visa application."
       ]
@@ -8212,7 +8212,7 @@ const allServicesData: ServiceItem[] = [
       heading: "How Visa Direct Immigration Can Help",
       paragraphs: [
         "A Global Talent application can involve detailed evidence requirements and different endorsement criteria across professional fields. Visa Direct Immigration can provide guidance on understanding the relevant route, reviewing documents and navigating the application process.",
-        "If you are searching for Global Talent Visa consultants, a Global Talent Visa lawyer or solicitor, check the provider's qualifications and regulatory authorisation before instructing them. Book Your Immigration Consultation to discuss your application.",
+        "If you are searching for Global Talent Visa consultants, a Global Talent Visa immigration adviser or immigration adviser, check the provider's qualifications and regulatory authorisation before instructing them. Book Your Immigration Consultation to discuss your application.",
       ],
     },
     {
@@ -8297,7 +8297,7 @@ const allServicesData: ServiceItem[] = [
   category: "Business Immigration",
   shortDescription: "Visa for elite sportspeople and coaches internationally established at the highest level of sport.",
   heroTagline: "Compete and coach at the highest level of British professional sport.",
-  seoTitle: "Sports Person Visa Lawyer UK | Visa Direct Immigration",
+  seoTitle: "Sports Person Visa Adviser UK | Visa Direct Immigration",
   seoDescription: "Need help with a UK Sports Person Visa? Get professional application support with eligibility, governing body endorsement, sponsorship and documents.",
   primaryCta: "Book Your Immigration Consultation",
   iconName: "Award",
@@ -8432,10 +8432,10 @@ const allServicesData: ServiceItem[] = [
       ]
     },
     {
-      heading: "Sports Person Visa Lawyer and Application Support",
+      heading: "Sports Person Visa Adviser and Application Support",
       paragraphs: [
         "A Sports Person Visa application involves coordination between the applicant, UK employer and relevant sports governing body. Errors in endorsement details, sponsorship records or supporting evidence can affect the outcome.",
-        "If you are searching for a Sports Person Visa lawyer, immigration solicitor or sports immigration adviser in the UK, check that the professional has the appropriate authorisation and experience. Visa Direct Immigration can provide application guidance to help you understand the process and prepare the relevant documentation.",
+        "If you are searching for a Sports Person Visa immigration adviser, immigration immigration adviser or sports immigration adviser in the UK, check that the professional has the appropriate authorisation and experience. Visa Direct Immigration can provide application guidance to help you understand the process and prepare the relevant documentation.",
         "We support clients in Birmingham, Bristol, Reading and across the UK through remote consultations.",
         "Book Your Immigration Consultation to discuss your Sports Person Visa application."
       ]
@@ -8665,8 +8665,8 @@ const allServicesData: ServiceItem[] = [
       answer: "Yes. If your sponsor is British, Irish or settled in the UK, you will normally receive settlement when your entry clearance application is approved. Applicants whose sponsors have temporary permission generally receive permission linked to the sponsor's status."
     },
     {
-      question: "Can an Adult Dependent Relative Visa solicitor help with my application?",
-      answer: "An appropriately qualified and authorised immigration solicitor can provide legal advice and assistance with the application. Visa Direct Immigration can also provide application guidance, help organise supporting documents and explain the relevant requirements."
+      question: "Can an Adult Dependent Relative Visa immigration adviser help with my application?",
+      answer: "An appropriately qualified and authorised immigration immigration adviser can provide legal advice and assistance with the application. Visa Direct Immigration can also provide application guidance, help organise supporting documents and explain the relevant requirements."
     }
   ],
   contentSections: [
@@ -8806,9 +8806,9 @@ const allServicesData: ServiceItem[] = [
       ]
     },
     {
-      heading: "Adult Dependent Relative Visa Solicitors and Application Support",
+      heading: "Adult Dependent Relative Visa Advisers and Application Support",
       paragraphs: [
-        "Families searching for Adult Dependent Relative Visa advisors or an immigration lawyer often need help understanding the strict care requirements, sponsor responsibilities and evidence needed for a successful application.",
+        "Families searching for Adult Dependent Relative Visa advisors or an immigration immigration adviser often need help understanding the strict care requirements, sponsor responsibilities and evidence needed for a successful application.",
         "This route can be challenging because the Home Office must be satisfied that the applicant genuinely requires long-term personal care and cannot obtain suitable care in their country of residence. Medical reports alone may not be sufficient without evidence of local care availability, affordability and the sponsor's financial circumstances.",
         "Visa Direct Immigration provides application guidance and support. We support families in Birmingham, Bristol and Reading, as well as remotely across the UK.",
         "Book Your Immigration Consultation to discuss your Adult Dependent Relative Visa application."
@@ -8953,7 +8953,7 @@ const allServicesData: ServiceItem[] = [
       heading: "Fee Waiver Applications",
       paragraphs: [
         "A UK immigration fee waiver allows eligible applicants to avoid paying certain immigration application fees or the Immigration Health Surcharge (IHS) when they cannot afford these costs. It is intended to help people who would otherwise struggle to access specific immigration routes because of their financial circumstances.",
-        "Visa Direct Immigration provides application guidance to individuals who need help understanding fee waiver eligibility, preparing financial evidence and completing the application process. If you are looking for an immigration fee waiver lawyer or consultant, understanding which applications qualify is an important first step."
+        "Visa Direct Immigration provides application guidance to individuals who need help understanding fee waiver eligibility, preparing financial evidence and completing the application process. If you are looking for an immigration fee waiver immigration adviser or consultant, understanding which applications qualify is an important first step."
       ]
     },
     {
@@ -9049,10 +9049,10 @@ const allServicesData: ServiceItem[] = [
       ]
     },
     {
-      heading: "Immigration Fee Waiver Lawyer and Application Support",
+      heading: "Immigration Fee Waiver Adviser and Application Support",
       paragraphs: [
         "A fee waiver application requires clear evidence of financial hardship and an understanding of which immigration charges can be waived. Errors in financial information, missing documents or applying under an ineligible route can create difficulties.",
-        "If you are searching for a fee waiver application lawyer, immigration solicitor or fee waiver consultant in the UK, check the professional's relevant qualifications and authorisation. Visa Direct Immigration can provide application guidance to help you understand the eligibility requirements, organise financial documents and prepare your request.",
+        "If you are searching for a fee waiver application immigration adviser, immigration immigration adviser or fee waiver consultant in the UK, check the professional's relevant qualifications and authorisation. Visa Direct Immigration can provide application guidance to help you understand the eligibility requirements, organise financial documents and prepare your request.",
         "We support clients in Birmingham, Bristol, Reading and across the UK through remote consultations.",
         "Book Your Immigration Consultation to discuss your fee waiver application and supporting evidence."
       ]
@@ -9067,8 +9067,8 @@ const allServicesData: ServiceItem[] = [
   category: "Personal Immigration",
   shortDescription: "The EU Family Permit, officially known as the EU Settlement Scheme (EUSS) Family Permit, allows eligible family members of certain EU, EEA, Swiss citizens and qualifying people of Northern Ireland to travel to the UK and join or accompany their relatives.",
   heroTagline: "Understand eligibility, prepare relationship evidence and complete your EU Family Permit application.",
-  seoTitle: "EU Family Permit Lawyer UK | Visa Direct Immigration",
-  seoDescription: "Need an EU Family Permit lawyer in the UK? Get application support with eligibility, family evidence, documents and the application process.",
+  seoTitle: "EU Family Permit Adviser UK | Visa Direct Immigration",
+  seoDescription: "Need an EU Family Permit immigration adviser in the UK? Get application support with eligibility, family evidence, documents and the application process.",
   primaryCta: "Book Your Immigration Consultation",
   iconName: "ShieldCheck",
   keyFeatures: [
@@ -9261,10 +9261,10 @@ const allServicesData: ServiceItem[] = [
       ]
     },
     {
-      heading: "EU Family Permit Lawyer and Application Support",
+      heading: "EU Family Permit Adviser and Application Support",
       paragraphs: [
         "An EU Family Permit application can involve complex questions about family relationships, dependency, residence dates and qualifying sponsor status. The correct evidence is particularly important where a relationship began after Brexit or where an applicant relies on a retained right of residence.",
-        "If you are searching for an EU Family Permit lawyer, immigration solicitor or EU family immigration adviser, check the professional's relevant qualifications, authorisation and experience with the EUSS.",
+        "If you are searching for an EU Family Permit immigration adviser, immigration immigration adviser or EU family immigration adviser, check the professional's relevant qualifications, authorisation and experience with the EUSS.",
         "Visa Direct Immigration can provide application guidance to help you understand the eligibility rules, organise supporting documents and prepare your application information. We support clients in Birmingham, Bristol, Reading and across the UK through remote consultations.",
         "Book Your Immigration Consultation to discuss your EU Family Permit application."
       ]
@@ -9526,7 +9526,7 @@ const allServicesData: ServiceItem[] = [
         "Ongoing Sponsor Licence Guidance: Providing support as your organisation manages its continuing sponsorship responsibilities."
       ],
       paragraphsAfterTable: [
-        "If you are searching for a Sponsor Licence Audit lawyer, immigration solicitor or sponsor licence compliance consultant, it is important to check the provider's relevant authorisation and professional credentials. Visa Direct Immigration can discuss the application and compliance support available for your organisation."
+        "If you are searching for a Sponsor Licence Audit immigration adviser, immigration immigration adviser or sponsor licence compliance consultant, it is important to check the provider's relevant authorisation and professional credentials. Visa Direct Immigration can discuss the application and compliance support available for your organisation."
       ]
     }
   ],

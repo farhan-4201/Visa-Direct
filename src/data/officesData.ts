@@ -30,20 +30,19 @@ export const officeLocations: OfficeLocation[] = [
     openingHours: "Monday – Friday: 9:00 AM – 5:30 PM",
   },
   {
-    id: "reading",
-    city: "Reading",
-    name: "Reading Office",
-    address: "Green Park, 200 Brook Dr, Reading RG2 6UB, United Kingdom",
+    id: "ilford",
+    city: "Ilford",
+    name: "Ilford Office (Primary)",
+    address: "103 Cranbrook Road, Ilford IG1 4PU, United Kingdom",
     phone: "0333 004 0117",
     email: "info@visadirectimmigration.com",
-    openingHours: "Monday – Friday: 9:00 AM – 5:30 PM",
+    openingHours: "Monday – Friday: 9:00 AM – 6:00 PM",
   },
 ];
 
 export const rotatingAddresses = [
   "Park House, Business Center, 10 Park St, Bristol BS1 5HX",
   "66-68 Hagley Rd, Birmingham B16 8PF",
-  "Green Park, 200 Brook Dr, Reading, RG2 6UB",
   "103 Cranbrook Road, Ilford IG1 4PU",
   "3 Newbridge Square, Swindon, Wiltshire SN1 1HN",
 ];

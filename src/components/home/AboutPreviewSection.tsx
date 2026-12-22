@@ -16,8 +16,8 @@ export function AboutPreviewSection() {
   const points = [
     {
       icon: <Award className="w-6 h-6 text-[#0c4c6d]" />,
-      title: "Skilled and Trustworthy Immigration Lawyers",
-      desc: "Trust our experienced immigration lawyers to expertly handle your visa applications with precision and care.",
+      title: "Experienced and Regulated Immigration Advisers",
+      desc: "Work with our IAA-regulated immigration advisers to handle your UK visa application with precision and care.",
     },
     {
       icon: <Briefcase className="w-6 h-6 text-[#0c4c6d]" />,

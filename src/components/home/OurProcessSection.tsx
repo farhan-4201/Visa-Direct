@@ -25,7 +25,7 @@ export function OurProcessSection() {
             <div key={idx} className="relative bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:bg-white hover:border-[#0c4c6d]/40 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
               <div className="text-5xl font-black text-slate-200 group-hover:text-[#0c4c6d]/10 transition-colors mb-4">{item.stepNumber}</div>
               <div>
-                <div className="w-14 h-14 rounded-xl bg-[#f4f8fa] border border-slate-100 flex items-center justify-center mb-5 group-hover:bg-[#0c4c6d] group-hover:text-white transition-colors">{item.icon}</div>
+                <div className="w-14 h-14 rounded-xl bg-[#f4f8fa] border border-slate-100 flex items-center justify-center mb-5 group-hover:bg-[#0c4c6d] group-hover:[&_svg]:text-white transition-colors">{item.icon}</div>
                 <h3 className="text-base font-bold text-[#072333] mb-2.5 group-hover:text-[#0c4c6d] transition-colors">{item.title}</h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{item.description}</p>
               </div>

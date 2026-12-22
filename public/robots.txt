@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://visadirectimmigration.com/sitemap.xml
+Sitemap: https://visadirectimmigration.com/blog-sitemap.xml

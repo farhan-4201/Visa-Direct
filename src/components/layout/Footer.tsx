@@ -12,8 +12,10 @@ import {
   ShieldCheck,
   CheckCircle2,
 } from "lucide-react";
+import { getPublishedBlogPosts } from "@/data/blogData";
 
 export function Footer() {
+  const latestInsights = getPublishedBlogPosts().slice(0, 3);
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
@@ -21,8 +23,8 @@ export function Footer() {
   return (
     <footer className="bg-[#071d2b] text-white pt-16 pb-8 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Main 3-Column Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 lg:gap-12 pb-12 border-b border-slate-800/80">
+        {/* Main 4-Column Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.2fr_0.9fr_1.2fr_1.3fr] gap-10 lg:gap-8 xl:gap-12 pb-12 border-b border-slate-800/80">
 
           {/* Column 1: About Firm with real logo */}
           <div className="space-y-4">
@@ -94,6 +96,7 @@ export function Footer() {
                 { href: "/", label: "Home" },
                 { href: "/about", label: "About Us" },
                 { href: "/services", label: "Immigration Services" },
+                { href: "/blog/", label: "Blog" },
                 { href: "/contact", label: "Contact Our Offices" },
               ].map(({ href, label }) => (
                 <li key={href}>
@@ -116,9 +119,33 @@ export function Footer() {
                 </Link>
               </li>
             </ul>
+
           </div>
 
-          {/* Column 3: Contact Details */}
+          {/* Column 3: Latest Insights */}
+          <div>
+            <h3 className="text-sm font-bold uppercase tracking-wider text-white mb-4 flex items-center gap-2">
+              <span className="w-2 h-2 rounded-full bg-[#c68a4c]" />
+              Latest Insights
+            </h3>
+            <ul className="space-y-4">
+              {latestInsights.map((post) => (
+                <li key={post.id}>
+                  <Link
+                    href={`/blog/${post.slug}/`}
+                    className="group block text-xs sm:text-sm text-slate-300 hover:text-white transition-colors"
+                  >
+                    <span className="block leading-snug">{post.title}</span>
+                    <time className="mt-1 block text-[11px] text-slate-500 group-hover:text-slate-400">
+                      {post.date}
+                    </time>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Column 4: Contact Details */}
           <div>
             <h3 className="text-sm font-bold uppercase tracking-wider text-white mb-4 flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-[#c68a4c]" />

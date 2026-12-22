@@ -217,7 +217,7 @@ export function AppointmentScheduler() {
         {step === 1 && (
           <div className="space-y-6">
             <p className="text-sm text-slate-600">
-              Please choose how you would prefer to meet with your immigration solicitor:
+              Please choose how you would prefer to meet with your immigration adviser:
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">

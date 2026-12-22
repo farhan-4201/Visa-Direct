@@ -9,7 +9,7 @@ export interface TeamMember {
 export const teamMembers: TeamMember[] = [
   {
     name: "A. Rahman",
-    role: "Senior Immigration Solicitor & Legal Director",
+    role: "Senior Immigration Adviser",
     qualifications: "LLB (Hons), LLM International Law",
     bio: "Over 18 years representing corporate sponsors and private clients across high-stakes immigration appeals, judicial reviews, and nationality law.",
     specialization: "Corporate Sponsorship & Judicial Reviews",

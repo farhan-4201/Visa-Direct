@@ -294,7 +294,7 @@ export function ContactForm() {
                       >
                         <option value="Birmingham Office">Birmingham Office (66-68 Hagley Rd)</option>
                         <option value="Bristol Office">Bristol Office (10 Park St)</option>
-                        <option value="Reading Office">Reading Office (200 Brook Dr)</option>
+                        <option value="Ilford Office (Primary)">Ilford Office (103 Cranbrook Rd)</option>
                         <option value="Online / Remote Consultation">Online / Remote Consultation</option>
                       </select>
                     </div>

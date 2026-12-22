@@ -103,7 +103,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
                   {service.shortDescription} Applying for the {service.title} requires strict
                   compliance with current UK Home Office immigration rules, specified evidence,
-                  and timely filing. Our specialist solicitors guide you through every legal nuance
+                  and timely filing. Our IAA-regulated immigration advisers guide you through every requirement
                   to ensure your submission is compliant and successful.
                 </p>
 

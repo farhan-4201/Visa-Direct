@@ -4,7 +4,7 @@ import { Award, ArrowRight, FileText, ShieldCheck } from "lucide-react";
 
 export function AboutSection() {
   const points = [
-    { icon: <Award className="w-6 h-6 text-[#0c4c6d]" />, title: "Skilled and Trustworthy Immigration Lawyers", desc: "Trust our experienced immigration lawyers to expertly handle your visa applications with precision and care." },
+    { icon: <Award className="w-6 h-6 text-[#0c4c6d]" />, title: "Experienced and Regulated Immigration Advisers", desc: "Work with our IAA-regulated immigration advisers to handle your UK visa application with precision and care." },
     { icon: <FileText className="w-6 h-6 text-[#0c4c6d]" />, title: "25+ Years of Experience", desc: "With years of dedicated experience, our team provides clear guidance to ensure your immigration process is smooth and successful." },
     { icon: <ShieldCheck className="w-6 h-6 text-[#0c4c6d]" />, title: "Complete Transparency", desc: "We maintain complete honesty and transparency; you will always be fully informed about every detail of your application." },
     { icon: <FileText className="w-6 h-6 text-[#0c4c6d]" />, title: "Professional Guidance", desc: "Receive authentic and professional advice from our immigration experts committed to your case's success." },

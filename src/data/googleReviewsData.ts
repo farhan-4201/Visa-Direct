@@ -1,3 +1,4 @@
+// [TODO: client to supply real verified Google reviews with exact dates]
 export interface GoogleReview {
   id: string;
   author: string;

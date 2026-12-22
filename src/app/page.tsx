@@ -12,17 +12,24 @@ import { FAQSection } from "@/components/home/FAQSection";
 import { FinalCtaSection } from "@/components/home/FinalCtaSection";
 import { FinalContactStrip } from "@/components/home/FinalContactStrip";
 import { buildPageMetadata } from "@/lib/seo";
+import { getHomepageSchema } from "@/lib/schema";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "UK Immigration Consultant Bristol & Birmingham | Visa Direct Immigration",
+  title: "UK Immigration Advisers | Visa Direct Immigration",
   description:
-    "Trusted UK immigration consultants in Bristol & Birmingham offering expert legal guidance for work, spouse, family, student, and business immigration visas.",
+    "IAA-regulated UK immigration advisers in Ilford, Bristol & Birmingham. Spouse, student, work & sponsor licence visas. Book a fixed-fee consultation today.",
   path: "/",
 });
 
 export default function HomePage() {
+  const homepageSchema = getHomepageSchema();
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homepageSchema) }}
+      />
       {/* 1. Hero Section */}
       <HeroSection />
 
