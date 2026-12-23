@@ -44,7 +44,13 @@ if (empty($name) || empty($email) || empty($phone)) {
     exit;
 }
 
-$apiKey = getenv("RESEND_API_KEY");
+$apiKey = getenv('RESEND_API_KEY');
+if ($apiKey === false || trim($apiKey) === '') {
+    http_response_code(500);
+    echo json_encode(['success' => false, 'error' => 'Email service is not configured.']);
+    exit;
+}
+
 $officeEmail = getenv('OFFICE_EMAIL') ?: 'info@visadirectimmigration.com';
 $fromEmail = getenv('FROM_EMAIL') ?: 'Visa Direct Immigration <info@visadirectimmigration.com>';
 
